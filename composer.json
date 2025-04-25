@@ -2,7 +2,7 @@
     "name": "queueit/queuetoken",
     "description": "Queue\u2011It QueueToken V1 PHP library",
     "require": {
-        "php": ">=8.0.0",
+        "php": ">=8.1.0",
         "ext-openssl": "*"
     },
     "autoload": {
