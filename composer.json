@@ -1,0 +1,21 @@
+{
+    "name": "queueit/queuetoken",
+    "description": "Queue-It QueueToken V1 PHP library",
+    "require": {
+        "php": ">=8.1.0",
+        "ext-openssl": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "QueueIT\\QueueTokenV1\\SDK\\": "src/"
+        },
+        "exclude-from-classmap": [
+            "tests/"
+        ]
+    },
+    "require-dev": {
+        "codeception/codeception": "^5.2",
+        "codeception/module-asserts": "^3.0",
+        "codeception/module-phpbrowser": "*"
+    }
+}
